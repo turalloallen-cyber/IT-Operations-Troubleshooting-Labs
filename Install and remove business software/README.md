@@ -1,6 +1,6 @@
 # Install and Remove Business Software
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 >
 > **Domain:** Windows 11 - Software Deployment and Version Management
 >
