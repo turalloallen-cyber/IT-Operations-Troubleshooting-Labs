@@ -1,6 +1,6 @@
 # BitLocker Recovery and Device Encryption Basics
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 >
 > **Domain:** Windows 11 - Device Encryption and BitLocker Recovery Workflow
 >
