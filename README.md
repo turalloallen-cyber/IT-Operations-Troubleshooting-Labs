@@ -1,6 +1,6 @@
 # IT-Support-And-Help-Desk-Lab-Scenarios
 
-**Author:** Nnamso Mkpong
+**Author:** Joey Turallo
 
 **Last Updated:** April 2026
 
@@ -13,7 +13,7 @@ The repository contains 15 labs covering the skills that appear most consistentl
 ---
 ## License
 
-© 2026 Nnamso Mkpong. All rights reserved.
+© 2026 Joey Turallo. All rights reserved.
 
 All written content in this repository including lab walkthroughs, ticket notes, and documentation is my original work produced from real lab sessions.
 
