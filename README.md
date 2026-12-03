@@ -6,7 +6,7 @@
 
 ---
 
-This is my personal IT Support Lab Portfolio, featuring hands-on projects and technical documentation independently developed by me to demonstrate my skills and practical knowledge in preparation for Help Desk, Service Desk, and Desktop Support roles.
+This is my personal IT Support Lab Portfolio, featuring hands-on projects and technical documentation independently developed by me to demonstrate my skills and practical knowledge.
 
 This repository contains 15 hands-on labs covering the skills most commonly required in IT Support and Help Desk job descriptions. Each lab folder includes three key components: a detailed step-by-step walkthrough in `README.md`, a professionally written ticket documenting the issue and resolution, and annotated screenshots providing evidence from the actual lab session.
 
