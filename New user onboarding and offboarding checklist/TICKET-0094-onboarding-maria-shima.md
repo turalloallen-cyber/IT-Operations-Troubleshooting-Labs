@@ -19,7 +19,7 @@
 | First Response Sent | 09:28 (13 minutes after intake) |
 | SLA Response Status | Met |
 | SLA Resolve Status | Met |
-| Assigned To | Nnamso Mkpong — IT Support |
+| Assigned To | Joey Turallo — IT Support |
 | New User | Maria Shima |
 | Department | Finance |
 | Manager | Heidi Hogan |
@@ -134,5 +134,5 @@ Heidi Hogan confirmed receipt of the handover note and confirmed the setup meets
 All provisioning completed for Maria Shima before the Monday 15 April 2026 start date. Device ready, account active, software installed, shared drive mapped, email access confirmed, and manager notified. No missed steps. No access gaps.
 
 **Documented by:**
-Nnamso Mkpong
+Joey Turallo
 IT Support Portfolio
