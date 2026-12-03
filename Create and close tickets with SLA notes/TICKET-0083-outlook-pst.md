@@ -19,7 +19,7 @@
 | First Response Sent | 08:52 (5 minutes after intake) |
 | SLA Response Status | Met |
 | SLA Resolve Status | Met |
-| Assigned To | Nnamso Mkpong - IT Support L1 |
+| Assigned To | Joey Turallo - IT Support L1 |
 | Affected User | Adaeze Nwosu |
 | Department | Legal |
 | Machine | WIN11-AN-04 |
@@ -51,7 +51,7 @@ The user is in the Legal department. Email access is critical to her role and th
 >
 > Your ticket is P2 High priority. Our target resolution time is 8 hours from this morning. I will aim to resolve this significantly sooner.
 >
-> Nnamso Mkpong - IT Support
+> Joey Turallo - IT Support
 
 ---
 
@@ -144,7 +144,7 @@ If scanpst had identified corruption, escalation to the Microsoft 365 team for m
 >
 > If you experience any further issues with Outlook, please do not hesitate to raise a new ticket. I will be closing TKT-0083 now.
 >
-> Nnamso Mkpong - IT Support
+> Joey Turallo - IT Support
 
 **10:10 - User reply received:** "Perfect, thank you so much. All working."
 
@@ -213,5 +213,5 @@ Evidence item six: User written confirmation received at 10:10.
 TKT-0083 closed with full resolution. Outlook PST path conflict resolved on WIN11-AN-04. No data loss. No escalation required. SLA met. User confirmed resolution in writing. Preventive action taken on machine and advisory raised to IT team lead.
 
 **Documented by:**
-Nnamso Mkpong
+Joey Turallo
 IT Support Portfolio
