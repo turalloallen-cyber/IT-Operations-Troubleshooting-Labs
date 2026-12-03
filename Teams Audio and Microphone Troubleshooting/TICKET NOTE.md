@@ -13,7 +13,7 @@
 | Ticket ID | 0057 |
 | Date Opened | April 2026 |
 | Date Resolved | April 2026 |
-| Assigned To | Nnamso Mkpong — IT Support |
+| Assigned To | Joey Turallo — IT Support |
 | Machine | WIN11_CLIENT01 |
 | Application | Microsoft Teams |
 | Audio Device | High Definition Audio Device (integrated) |
@@ -130,5 +130,5 @@ The key diagnostic insight is that Teams audio faults are almost always Windows-
 Teams audio fault resolved for affected user. Root cause identified as microphone device disabled at the Windows Recording device level. Re-enabled via Sound settings. Audio confirmed working in live Teams call. User advised on prevention and asked to report recurrence before meetings rather than during them. Ticket closed.
 
 **Documented by:**
-Nnamso Mkpong
+Joey Turallo
 IT Support Portfolio
