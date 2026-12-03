@@ -15,7 +15,7 @@
 | **Date Opened** | March 2026 - 09:07 AM |
 | **Date Resolved** | March 2026 - 09:24 AM |
 | **Resolution Time** | ~17 minutes |
-| **Assigned To** | Nnamso Mkpong - IT Support L1 |
+| **Assigned To** | Joey Turallo - IT Support L1 |
 | **Affected User** | Ben Tenison |
 | **Logon Name** | ben10@mylab.local |
 | **Department** | Sales |
