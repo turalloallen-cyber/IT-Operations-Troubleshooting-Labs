@@ -19,7 +19,7 @@
 | First Response Sent | 09:35 (3 minutes after intake) |
 | SLA Response Status | Met |
 | SLA Resolve Status | Met |
-| Assigned To | Nnamso Mkpong - IT Support L1 |
+| Assigned To | Joey Turallo - IT Support L1 |
 | Affected User | Chiamaka Bello |
 | Department | Legal |
 | Machine | WIN11-CB-01 |
