@@ -1,21 +1,21 @@
-# IT-Support-And-Help-Desk-Lab-Scenarios
+# IT-Operations-Troubleshooting-Labs
 
-**Author:** Nnamso Mkpong
+**Author:** Joey Turallo
 
-**Last Updated:** April 2026
+**Last Updated:** December 2026
 
 ---
 
-This is my personal IT support lab portfolio. Each lab was built and documented by me as part of my preparation for help desk, service desk, and desktop support roles.
+This is my personal IT Support Lab Portfolio, featuring hands-on projects and technical documentation independently developed by me to demonstrate my skills and practical knowledge in preparation for Help Desk, Service Desk, and Desktop Support roles.
 
-The repository contains 15 labs covering the skills that appear most consistently in IT support and Help desk job descriptions. Every lab folder holds three things: the full written walkthrough in README.md, a ticket note written in business style, and a screenshots folder with annotated evidence from the actual lab session.
+This repository contains 15 hands-on labs covering the skills most commonly required in IT Support and Help Desk job descriptions. Each lab folder includes three key components: a detailed step-by-step walkthrough in `README.md`, a professionally written ticket documenting the issue and resolution, and annotated screenshots providing evidence from the actual lab session.
 
 ---
 ## License
 
-© 2026 Nnamso Mkpong. All rights reserved.
+© 2026 Joey Turallo. All rights reserved.
 
-All written content in this repository including lab walkthroughs, ticket notes, and documentation is my original work produced from real lab sessions.
+
 
 You are welcome to read this repository and use it as a reference when building your own portfolio. You are not permitted to copy, republish, or repost my writeups, ticket notes, or documentation on any platform or under any other name without my explicit written permission. That includes uploading it to another GitHub account and presenting it as your own work.
 
