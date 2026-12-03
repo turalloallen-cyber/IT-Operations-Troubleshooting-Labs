@@ -73,4 +73,4 @@ User contacted the help desk at 09:07 AM reporting they were unable to log in to
 
 ---
 
-*Documented by Nnamso Mkpong | IT Support Portfolio*
+*Documented by Joey Turallo| IT Support Portfolio*
