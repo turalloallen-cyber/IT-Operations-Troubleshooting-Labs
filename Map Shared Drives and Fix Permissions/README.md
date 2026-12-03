@@ -1,6 +1,6 @@
 # Map Shared Drives and Fix Permissions
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 >
 > **Domain:** Active Directory Administration File Sharing and Permissions
 >
@@ -333,7 +333,7 @@ Log back in as Otobong Mkpong and attempt to open the share again. The drive ope
 ```
 ──────────────────────────────────────────────────────────────────
 TICKET #0053 | DEPARTMENT SHARE ACCESS - PERMISSIONS FAULT
-Technician: Nnamso Mkpong | Date: March 2026 | Priority: STANDARD
+Technician: Joey Turallo | Date: March 2026 | Priority: STANDARD
 ──────────────────────────────────────────────────────────────────
 
 ISSUE REPORTED:
