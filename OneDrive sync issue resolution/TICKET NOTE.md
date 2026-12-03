@@ -13,7 +13,7 @@
 | Ticket ID | 0056 |
 | Date Opened | April 2026 |
 | Date Resolved | April 2026 |
-| Assigned To | Nnamso Mkpong — IT Support |
+| Assigned To | Joey Turallo — IT Support |
 | Machine | WIN11_CLIENT01 |
 | OneDrive Account | Nnamso — Personal (Microsoft Account) |
 | Affected Folder | Sync Test |
@@ -141,5 +141,5 @@ OneDrive sync complaints are among the most common Microsoft 365 tickets. The ty
 OneDrive sync restored for affected user on WIN11_CLIENT01. Root cause identified as sync paused at the client level. Resolved by resuming sync via the system tray icon. All pending file changes uploaded successfully. No data loss, no infrastructure changes required. Ticket closed.
 
 **Documented by:**
-Nnamso Mkpong
+Joey Turallo
 IT Support Portfolio
