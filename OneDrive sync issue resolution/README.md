@@ -1,6 +1,6 @@
 # OneDrive Sync Issue Resolution
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 >
 > **Domain:** Microsoft 365 - Cloud File Sync
 >
