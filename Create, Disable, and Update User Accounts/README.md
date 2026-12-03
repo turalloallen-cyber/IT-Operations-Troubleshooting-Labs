@@ -371,7 +371,7 @@ The downward arrow icon disappears from the user object and the account returns 
 ```
 ──────────────────────────────────────────────────────────────────
 TICKET #0051 | NEW STARTER PROVISIONING + TEMPORARY SUSPENSION
-Technician: Nnamso Mkpong | Date: March 2026 | Priority: STANDARD
+Technician: Joey Turallo | Date: March 2026 | Priority: STANDARD
 ──────────────────────────────────────────────────────────────────
 
 ISSUE REPORTED:
