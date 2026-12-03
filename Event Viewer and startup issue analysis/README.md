@@ -1,6 +1,6 @@
 # Event Viewer and Startup Issue Analysis
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 >
 > **Domain:** Windows 11 - Startup Performance and Event Log Diagnostics
 >
