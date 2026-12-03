@@ -13,7 +13,7 @@
 | Ticket ID | 0055 |
 | Date Opened | March 2026 |
 | Date Resolved | March 2026 |
-| Assigned To | Nnamso Mkpong — IT Support |
+| Assigned To | Joey Turallo — IT Support |
 | Machine | WIN11_CLIENT01 |
 | Client IP | [CLIENT_IP] |
 | Default Gateway | [DEFAULT_GATEWAY] |
