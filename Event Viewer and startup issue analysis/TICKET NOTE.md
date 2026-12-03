@@ -13,7 +13,7 @@
 | Ticket ID | 0061 |
 | Date Opened | April 3, 2026 |
 | Date Resolved | April 3, 2026 |
-| Assigned To | Nnamso Mkpong — IT Support |
+| Assigned To | Joey Turallo — IT Support |
 | Machine | Shark007 |
 | OS | Windows 11 |
 | Tools Used | Task Manager Startup Apps, Event Viewer Application Log |
@@ -156,5 +156,5 @@ Event ID 4096 from VBScriptDeprecationAlert is not just a current fault indicato
 Startup performance fault and login crash investigated and remediated on machine Shark007. BlueStacksServices.exe identified as primary cause via Task Manager Startup Apps (High impact, 88–106 child processes) and corroborated by Event Viewer Event ID 4096 (VBScriptDeprecationAlert, ProcessTree confirming BlueStacks invocation during winlogon). Startup item disabled. Seven additional non-essential startup items disabled to further reduce boot load. User informed and advised on next steps. Reboot verification pending. Forward risk of VBScript deprecation noted and flagged for follow-up.
 
 **Documented by:**
-Nnamso Mkpong
+Joey Turallo
 IT Support Portfolio
