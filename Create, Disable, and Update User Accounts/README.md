@@ -1,6 +1,6 @@
 #  User Account Creation and Management
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 > 
 > **Domain:** Active Directory Administration
 > 
