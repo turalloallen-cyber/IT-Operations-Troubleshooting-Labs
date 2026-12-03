@@ -1,6 +1,6 @@
 # DNS and Internet Connectivity Troubleshooting
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 >
 > **Domain:** Network Diagnostics- DNS and Name Resolution
 >
