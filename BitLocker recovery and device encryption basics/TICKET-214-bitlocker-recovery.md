@@ -1,4 +1,4 @@
-# Help Desk Ticket #0091
+# Help Desk Ticket #214
 
 **Category:** Windows 11, BitLocker Recovery, Device Encryption
 **Priority:** P1 Critical (user completely locked out, no workaround)
@@ -10,7 +10,7 @@
 
 | Field | Value |
 |---|---|
-| Ticket ID | TKT-0091 |
+| Ticket ID | TKT-214 |
 | Date Opened | April 5, 2026 - 09:32 |
 | Date Resolved | April 5, 2026 - 10:07 |
 | Total Resolution Time | 35 minutes |
@@ -210,5 +210,5 @@ Post-recovery TPM reset performed: Yes.
 P1 BitLocker recovery resolved for WIN11-CB-01 — Chiamaka Bello, Legal. Root cause: firmware update applied April 4 changed TPM boot measurements. Recovery key retrieved from Intune after identity verification. Key delivered verbally. Access restored at 09:52. TPM platform validation reset at 09:54. Reboot confirmed at 10:07 — no recurrence. No data loss. Security protocol followed in full. Post-incident advisory sent to IT operations for fleet-wide TPM reset on affected devices. Ticket closed.
 
 **Documented by:**
-Nnamso Mkpong
+Joey Turallo
 IT Support Portfolio
