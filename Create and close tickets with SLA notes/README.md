@@ -1,6 +1,6 @@
 # Create and Close Tickets with SLA Notes
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 >
 > **Domain:** IT Service Desk - Ticket Management and SLA Documentation
 >
