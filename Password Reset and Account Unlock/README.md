@@ -1,6 +1,6 @@
 # Password Reset and Account Unlock
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 > 
 > **Domain:** Active Directory Administration
 > 
