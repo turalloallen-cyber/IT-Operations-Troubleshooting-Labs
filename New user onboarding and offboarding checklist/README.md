@@ -1,6 +1,6 @@
 # New User Onboarding and Offboarding Checklist
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 >
 > **Domain:** Windows Server - Active Directory, Device Management, Software Deployment, Access Control
 >
