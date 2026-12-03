@@ -13,7 +13,7 @@
 | Ticket ID | 0054 |
 | Date Opened | March 2026 |
 | Date Resolved | March 2026 |
-| Assigned To | Nnamso Mkpong - IT Support |
+| Assigned To | Joey Turallo - IT Support |
 | Machine | WIN11_CLIENT01 |
 | Client IP | [CLIENT_IP] |
 | Default Gateway | [DEFAULT_IP] |
@@ -137,5 +137,5 @@ Internet connectivity complaints are among the most frequent helpdesk calls in a
 Internet connectivity restored for affected user on WIN11_CLIENT01. Root cause identified as a disconnected network adapter at the physical layer. Issue resolved without any configuration changes. Diagnostic sequence completed in under five minutes using ipconfig and ping.
 
 **Documented by:**
-Nnamso Mkpong
+Joey Turallo
 IT Support Portfolio
