@@ -1,6 +1,6 @@
 # Network Troubleshooting with ipconfig and ping
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 >
 > **Domain:** Network Diagnostics - Command Line Tools
 >
@@ -209,7 +209,7 @@ ping 8.8.8.8
 ```
 ──────────────────────────────────────────────────────────────────
 TICKET #0054 | USER REPORTS INTERNET DOWN - CONNECTIVITY CHECK
-Technician: Nnamso Mkpong | Date: March 2026 | Priority: STANDARD
+Technician: Joey Turallo | Date: March 2026 | Priority: STANDARD
 ──────────────────────────────────────────────────────────────────
 
 ISSUE REPORTED:
