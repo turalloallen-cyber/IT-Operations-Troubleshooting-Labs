@@ -133,5 +133,5 @@ The correct first response is to run `ping 8.8.8.8`. If that succeeds, the inter
 Browsing connectivity restored for affected user on WIN11_CLIENT01. Root cause identified as incorrect DNS server configuration pointing to non-existent addresses. Resolved by restoring correct DNS entries and flushing the resolver cache. No hardware or infrastructure changes required. Ticket closed.
 
 **Documented by:**
-Nnamso Mkpong
+Joey Turallo
 IT Support Portfolio
