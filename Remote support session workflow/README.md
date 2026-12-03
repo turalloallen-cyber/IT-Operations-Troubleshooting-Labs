@@ -1,6 +1,6 @@
 # Remote Support Session Workflow
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 >
 > **Domain:** Remote Assistance - Help Desk Support Workflow
 >
@@ -30,7 +30,7 @@ This scenario covers a complete first-line remote support workflow: creating the
 
 | Component | Detail |
 |---|---|
-| **Technician Machine** | Windows 11 - Nnamso Mkpong (Technician) |
+| **Technician Machine** | Windows 11 - Joey Turallo (Technician) |
 | **Remote User Machine** | Windows 11 - Elisha Ibanga (User) |
 | **Remote Tool** | Quick Assist (built into Windows 11) |
 | **Ticket Logged In** | Notepad (simulating a ticketing system) |
