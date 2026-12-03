@@ -13,7 +13,7 @@
 | Ticket ID | 0042 |
 | Date Opened | April 2026 |
 | Date Resolved | April 2026 |
-| Assigned To | Nnamso Mkpong — IT Support |
+| Assigned To | Joey Turallo — IT Support |
 | Machine | WIN11_CLIENT01 |
 | Application | Adobe Acrobat Reader |
 | Approved Version | 2025.001.21288 (64-bit) |
