@@ -1,6 +1,6 @@
 # BitLocker Recovery and Device Encryption Basics
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 >
 > **Domain:** Windows 11 - Device Encryption and BitLocker Recovery Workflow
 >
@@ -26,7 +26,7 @@ Enable BitLocker Drive Encryption on a test VM, document the full encryption wor
 
 ## Business Scenario
 
-> **Ticket #0091 | BitLocker Recovery Screen - User Locked Out After Firmware Update**
+> **Ticket #214 | BitLocker Recovery Screen - User Locked Out After Firmware Update**
 >
 > A remote user contacts the service desk and reports that their laptop is showing a blue recovery screen asking for a 48-digit BitLocker recovery key. The screen appeared after an IT team applied a firmware update to the device overnight. The user cannot access Windows, cannot access any company data and cannot start work. The technician must verify the user identity, locate the recovery key from the approved organisational source, guide the user through key entry and confirm access is restored. The entire process must be documented in the ticket without the recovery key itself being written anywhere outside the approved key management system.
 
@@ -187,7 +187,7 @@ Rule five: After a successful recovery event, advise the user and their manager 
 
 ## Help Desk Ticket Note
 
-See `TICKET-0091-bitlocker-recovery.md` in this folder.
+See `TICKET-214-bitlocker-recovery.md` in this folder.
 
 ---
 
