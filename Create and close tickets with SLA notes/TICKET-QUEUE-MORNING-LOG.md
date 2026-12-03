@@ -357,5 +357,5 @@ TKT-0085 — Follow up with L2 Network Team by 13:00 for a status update. Update
 All tickets in queue are documented with full notes. TKT-0083 has a dedicated full lifecycle file (TICKET-0083-outlook-pst.md). TKT-0085 escalation notes have been passed to the L2 Network Team channel with full context. TKT-0084 requires an HR response chase if not received by end of business April 8.
 
 **Documented by:**
-Nnamso Mkpong
+Joey Turallo
 IT Support Portfolio
