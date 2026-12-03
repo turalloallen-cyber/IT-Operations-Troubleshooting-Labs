@@ -15,7 +15,7 @@
 | Date Resolved | April 2026 |
 | Assigned To | Nnamso Mkpong — IT Support |
 | Machine | WIN11-NM-01 |
-| Account | Nnamso Mkpong (nnamsotechie@gmail.com) |
+| Account | Joey Turallo (jturallosotechie@gmail.com) |
 | OS | Windows 11 |
 | System Drive | Local Disk C: — 63.0 GB total |
 | Pre-Cleanup Free Space | 4.09 GB |
@@ -166,5 +166,5 @@ Network configuration, user account or licence settings, installed application f
 Low disk space condition resolved on WIN11-NM-01. Free space increased from 4.09 GB to 34.5 GB (approximately 30.4 GB recovered) via Storage Settings temporary file cleanup and Disk Cleanup. No user data removed. Outlook and Windows Update expected to resume normal operation. User informed and advised on maintenance practices. Storage Sense confirmed active. Ticket closed.
 
 **Documented by:**
-Nnamso Mkpong
+Joey Turallo
 IT Support Portfolio
