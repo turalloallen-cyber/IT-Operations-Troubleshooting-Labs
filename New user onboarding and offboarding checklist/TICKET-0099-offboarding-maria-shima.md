@@ -19,7 +19,7 @@
 | First Response Sent | 14:35 (13 minutes after intake) |
 | SLA Response Status | Met |
 | SLA Resolve Status | Met |
-| Assigned To | Nnamso Mkpong — IT Support |
+| Assigned To | Joey Turallo — IT Support |
 | Departing User | Maria Shima |
 | Department | Finance |
 | Manager | Heidi Hogan |
@@ -170,5 +170,5 @@ All offboarding actions completed for Maria Shima by 17:15 on 30 April 2026 — 
 Related onboarding ticket: TKT-0094 (completed 14 April 2026).
 
 **Documented by:**
-Nnamso Mkpong
+Joey Turallo
 IT Support Portfolio
