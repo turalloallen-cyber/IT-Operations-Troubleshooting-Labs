@@ -1,6 +1,6 @@
 # Disk Cleanup and Low Storage Remediation
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 >
 > **Domain:** Windows 11 - Storage Management and Disk Cleanup
 >
@@ -31,7 +31,7 @@ Low disk space is one of the most impactful and preventable faults in a managed 
 | Component | Detail |
 |---|---|
 | **Client OS** | Windows 11 |
-| **Account** | Nnamso Mkpong (nnamsotechie@gmail.com) |
+| **Account** | Joey Turallo (jturallosotechie@gmail.com) |
 | **System Drive** | Local Disk C: - 63.0 GB total capacity |
 | **Pre-Cleanup Free Space** | 4.08 GB (4.09 GB shown in File Explorer) |
 | **Post-Cleanup Free Space** | 34.5 GB |
