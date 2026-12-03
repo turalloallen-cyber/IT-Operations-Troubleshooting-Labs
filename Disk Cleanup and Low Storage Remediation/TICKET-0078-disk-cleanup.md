@@ -13,7 +13,7 @@
 | Ticket ID | 0078 |
 | Date Opened | April 2026 |
 | Date Resolved | April 2026 |
-| Assigned To | Nnamso Mkpong — IT Support |
+| Assigned To | Joey Turallo — IT Support |
 | Machine | WIN11-NM-01 |
 | Account | Joey Turallo (jturallosotechie@gmail.com) |
 | OS | Windows 11 |
