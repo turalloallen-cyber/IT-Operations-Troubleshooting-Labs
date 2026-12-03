@@ -143,5 +143,5 @@ The correct approach is to confirm what is installed before making changes, inst
 Software deployment completed for WIN11_CLIENT01. Approved Adobe Acrobat Reader 2025.001.21288 (64-bit) confirmed installed and running. Legacy conflicting version Adobe Acrobat 5.0 removed via Installed Apps. No warnings on launch. Version string confirmed unchanged after legacy removal. User informed and advised on correct shortcut to use. Ticket closed.
 
 **Documented by:**
-Nnamso Mkpong
+Joey Turallo
 IT Support Portfolio
