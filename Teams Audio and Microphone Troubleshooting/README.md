@@ -1,6 +1,6 @@
 # Teams Audio and Microphone Troubleshooting
 
-> **Author:** Nnamso Mkpong
+> **Author:** Joey Turallo
 >
 > **Domain:** Microsoft 365 - Teams Audio Support
 >
