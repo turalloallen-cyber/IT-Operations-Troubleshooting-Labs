@@ -15,7 +15,7 @@
 | Date Resolved | April 2026 |
 | Assigned To | Joey Turallo — IT Support |
 | Machine | WIN11-NM-01 |
-| Account | Joey Turallo (jturallosotechie@gmail.com) |
+| Account | Nnamso Mkpong (nnamsosotechie@gmail.com) |
 | OS | Windows 11 |
 | System Drive | Local Disk C: — 63.0 GB total |
 | Pre-Cleanup Free Space | 4.09 GB |
